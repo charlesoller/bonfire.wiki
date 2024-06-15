@@ -1,4 +1,4 @@
-### [🚀 Features List](https://github.com/Waris-95/Bonfire/wiki/📝Features-List)
+### [🚀 Features List](https://github.com/charlesoller/bonfire/wiki/📝Features-List)
 Discover the comprehensive list of features required for our stellar minimum viable product.
 
 ### [💡 Database Schema](https://github.com/charlesoller/bonfire/wiki/📑-Database-Schema)
