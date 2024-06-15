@@ -4,7 +4,7 @@ Discover the comprehensive list of features required for our stellar minimum via
 ### [💡 Database Schema](https://github.com/charlesoller/bonfire/wiki/📑-Database-Schema)
 Unveil the intricate schema of our powerful PostgreSQL database, the backbone of Bonfire's operations.
 
-### [📚 User Stories](https://github.com/Waris-95/Bonfire/wiki/User-Stories)
+### [📚 User Stories](https://github.com/charlesoller/bonfire/wiki/👨🏽-User-Stories)
 Immerse yourself in captivating user stories, meticulously detailing each feature's journey, accompanied by their exacting acceptance criteria.
 
 ### [🔗 API Routes](https://github.com/charlesoller/bonfire/wiki/📎-Routes-API)
