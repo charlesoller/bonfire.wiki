@@ -10,6 +10,9 @@ Immerse yourself in captivating user stories, meticulously detailing each featur
 ### [🔗 API Routes](https://github.com/charlesoller/bonfire/wiki/📎-Routes-API)
 Embark on a journey through our meticulously designed API routes, serving JSON data and facilitating seamless interaction between the frontend and backend.
 
+### [⬢ State Shape]
+Checkout the general layout of our redux store to see how our data is organized on the frontend.
+
 ---
 
 🌟 **Check out the inspiration behind Bonfire at https://discord.com**
